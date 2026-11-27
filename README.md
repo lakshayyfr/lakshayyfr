@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**lakshayyfr/lakshayyfr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a B.Tech CSE (AI & ML) student interested in Artificial Intelligence, Machine Learning and software development.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Technology | Proficiency |
+|---|---|
+| Python | Beginner |
+| Linux | Foundational |
+| Bash | Beginner |
+| Git & GitHub | Foundational |
+| HTML & CSS | Beginner |
+| REST APIs & JSON | Foundational |
+
+## Academic Project
+
+### Developer Ecosystem Portfolio
+A beginner-level academic project demonstrating Linux commands, shell scripting, Git version control and API interaction.
+
+[View Project](https://github.com/lakshayyfr/DeveloperPortfolio)
+
+## Currently Learning
+- Python programming
+- Data Structures and Algorithms
+- Mathematics for Machine Learning
+- Artificial Intelligence and Machine Learning
+
+## Career Goal
+To develop practical AI and ML skills through continuous learning and hands-on projects.
